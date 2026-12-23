@@ -95,7 +95,9 @@ BOARD_KERNEL_IMAGE_NAME := Image
 
 TARGET_KERNEL_SOURCE := kernel/oneplus/sm8750
 
-TARGET_KERNEL_ADDITIONAL_FLAGS := CONFIG_OPLUS_DEVICE_DTBS=y
+TARGET_KERNEL_ADDITIONAL_FLAGS := \
+    CONFIG_OPLUS_DEVICE_DTBS=y \
+    USERCFLAGS=--sysroot=/nonexistent
 TARGET_KERNEL_CONFIG := \
     gki_defconfig \
     vendor/sun_perf.config \
